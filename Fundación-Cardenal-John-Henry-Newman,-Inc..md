@@ -31,4 +31,13 @@ Estos objetivos básicos, se lograrán dentro de un marco de actuación que se d
 **a)** Reuniones periódicas de intercambio entre sus directivos, miembros y relacionados con personalidades, ejecutivos privados y funcionarios públicos nacionales e internacionales; y
 
 **b)** Emisión de boletines informativos y de toda clase de publicaciones necesarias para sus fines, que estimulen a personas, sociedades de comercio y asociaciones a conocer y fomentar los principios e ideales de la asociación.
-  
+
+Sus miembros fundadores son los siguientes:
+
+MONS. NORBERTO RAMÓN POLANCO PÉREZ, presidente
+ING. IND. NATHALIE POLANCO TAVAREZ, vicepresidente
+ROSSY FREDILY BELTRÉ DE OLEO, tesorera
+JULIA SHUVALOVA, secretaria
+LEONARDO ESTÉVEZ JIMÉNEZ, vocal
+LICDA. LIS ESTHER POLANCO, vocal
+ALEJANDRO ABREU GARCÍA, vocal
