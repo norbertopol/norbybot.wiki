@@ -1,6 +1,6 @@
 La **Fundación Cardenal John Henry Newman, Inc.,** fue fundada el día 7 de agosto del año 2015, justamente el mismo día que recibimos la concesión de uso del nombre comercial por certificación emitida por la Oficina Nacional de la Propiedad Industrial del Ministerio de Industria y Comercio de la República Dominicana, en virtud de la Ley 20-00 sobre Propiedad Industrial. La misma fue incorporada por medio de la Resolución No. 00002 del 16 de febrero del 2023, emitida por la Procuraduría General de la República Dominicana.  
 
-El domicilio social se encuentra en el número 467 de la avenida Guarocuya, sector El Millón I, Distrito Nacional, República Dominicana, Código Postal No. 10149, y correo electrónico: _Fundationcjhn@gmail.com_, teléfono 1 (849) 354-5336.  
+El domicilio social se encuentra en el número 467 de la avenida Guarocuya, sector El Millón I, ciudad de Santo Domingo de Guzmán, Distrito Nacional, Capital de la República Dominicana, Código Postal No. 10149, y correo electrónico: _Fundationcjhn@gmail.com_, teléfono 1 (849) 354-5336.  
 
 El objetivo de la entidad es **“Ayudar y proveer materialmente a sectores vulnerables de la sociedad dominicana, representándolos y actuando en su favor y provecho. Igualmente, realizar actividades y eventos sociales, culturales, artísticos y religiosos."**
 
