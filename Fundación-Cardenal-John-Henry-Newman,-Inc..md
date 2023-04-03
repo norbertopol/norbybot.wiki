@@ -34,10 +34,10 @@ Estos objetivos básicos, se lograrán dentro de un marco de actuación que se d
 
 Sus miembros fundadores son los siguientes:
 
-MONS. NORBERTO RAMÓN POLANCO PÉREZ, presidente
-ING. IND. NATHALIE POLANCO TAVAREZ, vicepresidente
-ROSSY FREDILY BELTRÉ DE OLEO, tesorera
-JULIA SHUVALOVA, secretaria
-LEONARDO ESTÉVEZ JIMÉNEZ, vocal
-LICDA. LIS ESTHER POLANCO, vocal
-ALEJANDRO ABREU GARCÍA, vocal
+MONS. NORBERTO RAMÓN POLANCO PÉREZ, presidente;
+ING. IND. NATHALIE POLANCO TAVAREZ, vicepresidente;
+ROSSY FREDILY BELTRÉ DE OLEO, tesorera;
+JULIA SHUVALOVA, secretaria;
+LEONARDO ESTÉVEZ JIMÉNEZ, vocal;
+LICDA. LIS ESTHER POLANCO, vocal;
+ALEJANDRO ABREU GARCÍA, vocal.
